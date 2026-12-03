@@ -21,7 +21,7 @@
 - [B 站海外充值完整指南｜分清电池、B 币、大会员，海外华人充值渠道对比-CARDMVP](bilibili-haiwai.md)
 - [海外抖音钻石充值实测｜对比好几个渠道，说说我一直在用的 CARDMVP](douyin-zuanshi-pianyi.md)
 - [海外怎么充值抖音抖币？美国、马来西亚、澳洲华人充值抖音完整攻略-CARDMVP海外充值](douyin-doubi.html)
-- [海外充抖音不只盯着安全，平价好用的渠道分享](haiwaichongzhi.html)
+- [快手充值在哪里充？海外用户快币充值渠道对比 CARDMVP 直实质测](kuaishou-chongzhi-zai-nali.html)
 - [海外充值實用分享，這家靠譜平台值得收藏](haiwai-chongzhi.html)
 - [快手七夕活动来袭,高性价比快币充值主力心仪主播冲榜](kuaishou-qixi.html)
 - [海外儲值常見风控原因｜大額儲值怎麼降低帳號限制風險](haiwai1.md)
