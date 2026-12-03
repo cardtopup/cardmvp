@@ -7,9 +7,9 @@ description: Looking for Bigo recharge? This guide compares Bigo top up options 
 keywords: bigo recharge, bigo top up, bigo live recharge, bigo diamond top up, CARDMVP, overseas top up platform
 ---
 
-If you spend time on Bigo Live, you already know how important diamonds are. Sending gifts, joining live rooms, supporting your favorite streamers — all of it needs diamonds. But for users living outside China, doing a [Bigo recharge](https://www.cardmvp.com/goods/info/bigo) is not as simple as it looks. App store in-app purchases add a hefty platform fee, and many local payment methods simply do not work on the official channel.
+If you spend time on Bigo Live, you already know how important diamonds are. Sending gifts, joining live rooms, supporting your favorite streamers — all of it needs diamonds. But for users living outside China, doing a [Bigo recharge](https://www.cardmvp.com/en/goods/info/bigolive) is not as simple as it looks. App store in-app purchases add a hefty platform fee, and many local payment methods simply do not work on the official channel.
 
-I have tried several options over the past months. Here is a practical breakdown to help you decide where to do your next [Bigo top up](https://www.cardmvp.com/goods/info/bigo).
+I have tried several options over the past months. Here is a practical breakdown to help you decide where to do your next [Bigo top up](https://www.cardmvp.com/en/goods/info/bigolive).
 
 ## Common Bigo recharge options for overseas users
 
@@ -21,7 +21,7 @@ I have tried several options over the past months. Here is a practical breakdown
 
 ## My Bigo top up experience with CARDMVP
 
-I now use [CARDMVP](https://www.cardmvp.com/), an [overseas top up](https://www.cardmvp.com/) platform that supports [Bigo recharge](https://www.cardmvp.com/goods/info/bigo) via UID direct top up. The process is straightforward:
+I now use [CARDMVP](https://www.cardmvp.com/en/), an [overseas top up](https://www.cardmvp.com/en/) platform that supports [Bigo recharge](https://www.cardmvp.com/en/goods/info/bigolive) via UID direct top up. The process is straightforward:
 
 1. Pick a diamond package on the product page.
 2. Enter your Bigo numeric ID — copy it from your profile rather than typing it manually.
