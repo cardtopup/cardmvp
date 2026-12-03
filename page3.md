@@ -192,6 +192,9 @@ description: CARDMVP 海外充值与游戏代充攻略文章目录第 3 页
   <a href="douyin-zuanshi-pianyi.html" class="article-item">
 <span class="article-item-title">海外抖音钻石充值实测｜对比好几个渠道，说说我一直在用的 CARDMVP</span>
 <span class="article-arrow">阅读 →</span>
+    <a href="kuaishou-chongzhi-zai-nali.html" class="article-item">
+<span class="article-item-title">快手充值在哪里充？海外用户快币充值渠道对比 CARDMVP 直实质测</span>
+<span class="article-arrow">阅读 →</span>
 </div>
 
 <nav class="pagination-box" aria-label="文章列表分页">
