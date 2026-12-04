@@ -1,7 +1,7 @@
 ---
 title: Bigo 充值钻石没到账怎么办？海外用户先排查这几处，别重复下单
 date: 2026-12-04
-author: CARDMVP
+author: haiwaigonglue
 lang: zh-CN
 description: 在海外给 Bigo Live 充值钻石，付款失败、钻石不到账、账号被风控是三个高频问题。这篇按现象逐个给出排查办法，帮你先把问题解决了，再简单聊充值渠道怎么选。
 keywords: bigo充值，bigo钻石充值，bigo top up，海外bigo充值，bigo充值不到账
@@ -43,7 +43,7 @@ App 内购走的是应用商店通道，海外 Apple ID 和 Google 账号虽然�
 
 问题排查完，怎么选渠道其实就清楚了。只填 Bigo ID 就能充，不用交密码、不用扫码登录；能用海外卡或 PayPal 付款，外币直接结算，不麻烦国内亲友；再就是有订单记录、有客服通道，出问题查得到单、找得到人。三条都满足，前面遇到的大多数问题都能避开。
 
-我自己在用的是 CARDMVP 这类海外充值平台，走的就是 ID 直充、海外支付、订单可查这几条，算符合上面标准的方案之一。同类能做的也有，按自己的支付习惯挑就行。bigo 充值入口放在文末。
+我自己在用的是 CARDMVP 这类[海外充值平台](https://www.cardmvp.com/)，走的就是 ID 直充、海外支付、订单可查这几条，算符合上面标准的方案之一。同类能做的也有，按自己的支付习惯挑就行。[bigo 充值入口](https://www.cardmvp.com/goods/info/bigo)放在文末。
 
 ## 几个常见问题
 
@@ -56,5 +56,3 @@ App 内购走的是应用商店通道，海外 Apple ID 和 Google 账号虽然�
 问，钻石多久到账？
 一般几分钟，高峰期慢一些。超过半小时没到，就凭订单号找客服。
 
-bigo 充值入口
-https://www.cardmvp.com/goods/info/bigo
