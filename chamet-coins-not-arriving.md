@@ -7,7 +7,7 @@ description: If your Chamet recharge failed, the coins did not arrive, or your a
 keywords: chamet recharge, chamet coin recharge, chamet coins not arriving, chamet top up, buy chamet coins
 ---
 
-If you are outside China and you top up Chamet, three things tend to go wrong. The payment will not go through, the coins do not show up, or the account behaves strangely afterward. All three have a predictable set of causes. Run through them before you pay a second time, because a duplicate order is the most common mistake people make here.
+If you are outside China and you [top up Chamet](https://www.cardmvp.com/en/goods/info/Chamet), three things tend to go wrong. The payment will not go through, the coins do not show up, or the account behaves strangely afterward. All three have a predictable set of causes. Run through them before you pay a second time, because a duplicate order is the most common mistake people make here.
 
 ## The payment fails at checkout
 
@@ -49,7 +49,7 @@ A channel that takes the cards or PayPal you actually use, settled in your own c
 
 A channel that keeps an order record and has a support contact you can reach.
 
-I currently use services like CARDMVP, which follow those three points for Chamet coin recharge. It is one option that works for me, not the only one. Pick whichever meets the same standard and fits how you pay. The Chamet recharge link is at the end.
+I currently use services like [CARDMVP](https://www.cardmvp.com/en/), which follow those three points for [Chamet coin recharge](https://www.cardmvp.com/en/goods/info/Chamet). It is one option that works for me, not the only one. Pick whichever meets the same standard and fits how you pay. The Chamet recharge link is at the end.
 
 ## Quick answers
 
