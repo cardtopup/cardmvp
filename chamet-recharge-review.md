@@ -9,7 +9,7 @@ keywords: chamet recharge, chamet diamonds, CARDMVP review, chamet top up, buy c
 
 If you live outside China and play Chamet, you have probably run into the same wall I did. You want to send gifts or unlock something, you tap recharge, and the payment either fails or the options do not fit a foreign card at all. That is what pushes most of us toward a third party top up service.
 
-The problem is trust. You pay first and wait for diamonds that only exist inside an app. There is no receipt you can hold. So when people ask me whether CARDMVP is a safe place for Chamet recharge, I give the same answer I always do. Do not take my word for it, and do not take theirs. Here is what I checked myself, and what I found.
+The problem is trust. You pay first and wait for diamonds that only exist inside an app. There is no receipt you can hold. So when people ask me whether CARDMVP is a safe place for [Chamet recharge](https://www.cardmvp.com/en/goods/info/Chamet), I give the same answer I always do. Do not take my word for it, and do not take theirs. Here is what I checked myself, and what I found.
 
 ## How Chamet recharge actually works
 
@@ -25,7 +25,7 @@ I used the [CARDMVP Chamet recharge page](https://www.cardmvp.com/en/goods/info/
 
 **What the site asks for.** Only the Chamet user ID and the amount. No password, no verification code. That cleared my first check.
 
-**Whether it takes my card.** I pay with an overseas card and the page supports the common global payment methods, settled in my own currency. This sounds ordinary until you have used a platform that only accepts domestic accounts. For an overseas buyer, that is the real barrier, and CARDMVP clears it.
+**Whether it takes my card.** I pay with an overseas card and the page supports the common global payment methods, settled in my own currency. This sounds ordinary until you have used a platform that only accepts domestic accounts. For an overseas buyer, that is the real barrier, and [CARDMVP](https://www.cardmvp.com/en/) clears it.
 
 **Whether the price is clear before I pay.** The amount I pay and the diamonds I receive are both shown on the order page. No extra charge appears halfway through. Hidden fees are common in this market, so seeing the full number up front counts for a lot.
 
