@@ -23,7 +23,7 @@
 - [海外怎么充值抖音抖币？美国、马来西亚、澳洲华人充值抖音完整攻略-CARDMVP海外充值](douyin-doubi.html)
 - [快手充值在哪里充？海外用户快币充值渠道对比 CARDMVP 直实质测](kuaishou-chongzhi-zai-nali.html)
 - [Bigo 充值钻石没到账怎么办？海外用户先排查这几处，别重复下单](bigo-chongzhi-paicha.html)
-- [快手七夕活动来袭,高性价比快币充值主力心仪主播冲榜](kuaishou-qixi.html)
+- [CARDMVP 跨境充值平台可信吗？我按六件事逐项核了一遍](cardmvp-trust-review.md)
 - [海外儲值常見风控原因｜大額儲值怎麼降低帳號限制風險](haiwai1.md)
 - [抖音金秋地区赛｜海外抖音充值抖币怎么充更划算攻略](douyin-chuzhi1.md)
 - [抖音鑽石怎麼充最划算？台灣海外抖音儲值平台推薦](douyin-zuanshi.md)
