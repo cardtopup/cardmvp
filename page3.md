@@ -198,6 +198,10 @@ description: CARDMVP 海外充值与游戏代充攻略文章目录第 3 页
   <a href="bigo-chongzhi-paicha.html" class="article-item">
 <span class="article-item-title">Bigo 充值钻石没到账怎么办？海外用户先排查这几处，别重复下单</span>
 <span class="article-arrow">阅读 →</span>
+    <a href="cardmvp-trust-review.html" class="article-item">
+<span class="article-item-title">CARDMVP 跨境充值平台可信吗？我按六件事逐项核了一遍</span>
+<span class="article-arrow">阅读 →</span>
+    </a>
 </div>
 
 <nav class="pagination-box" aria-label="文章列表分页">
