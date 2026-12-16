@@ -1,5 +1,5 @@
 ---
-title: Instant Global Game Top-Up & Digital Gift Cards: A Fast, Secure Way to Recharge Worldwide - CARDMVP
+title: Instant Global Game Top-Up & Digital Gift Cards，A Fast, Secure Way to Recharge Worldwide - CARDMVP
 date: 2026-12-16
 author: CARDMVP
 lang: en
