@@ -23,9 +23,9 @@ Three problems come up again and again:
 
 Different games use different currencies, and knowing which one you need saves a lot of confusion:
 
-- **[PUBG Mobile UC](https://www.cardmvp.com/en/goods/info/pubg)** — the premium currency for outfits, skins and crates. A frequent search term is "buy cheap PUBG UC online", but price should never be the only filter; channel legitimacy matters more.
-- **[Mobile Legends: Bang Bang (MLBB) Diamonds](https://www.cardmvp.com/en/goods/info/mlbb)** — used for heroes, skins and in-event draws. Popular across Southeast Asia.
-- **[Free Fire Diamonds](https://www.cardmvp.com/en/goods/info/freefire)** — the paid currency for bundles and events, widely used in Southeast Asia and Latin America.
+- **[PUBG Mobile UC](https://www.cardmvp.com/en/goods/info/PUBGMobile)** — the premium currency for outfits, skins and crates. A frequent search term is "buy cheap PUBG UC online", but price should never be the only filter; channel legitimacy matters more.
+- **[Mobile Legends: Bang Bang (MLBB) Diamonds](https://www.cardmvp.com/en/goods/info/Zero)** — used for heroes, skins and in-event draws. Popular across Southeast Asia.
+- **Free Fire Diamonds** — the paid currency for bundles and events, widely used in Southeast Asia and Latin America.
 - **Razer Gold** — a stored-value wallet accepted across a large catalogue of games, useful if you play several titles and want one balance.
 - **PlayStation / Xbox gift cards** — for console credit, subscriptions and store purchases without linking a card.
 
@@ -50,4 +50,4 @@ When comparing services, three promises are worth checking rather than taking at
 
 The hassle of topping up from overseas is rarely about finding a channel — it is about finding one that is legitimate, transparent and responsive. Pick a service that shows clear pricing, offers round-the-clock help and sources through official channels, and most of the usual headaches disappear.
 
-If you are new to this, start with a small [PUBG Mobile UC](https://www.cardmvp.com/en/goods/info/pubg) or [digital gift card](https://www.cardmvp.com/en/) order to test the flow. Once it works, the process takes only a few minutes.
+If you are new to this, start with a small PUBG Mobile UC or [digital gift card](https://www.cardmvp.com/en/) order to test the flow. Once it works, the process takes only a few minutes.
