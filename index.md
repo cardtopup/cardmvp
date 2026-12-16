@@ -1,4 +1,4 @@
-# CARDMVP｜海外充值 & 海外储值博客
+# CARDMVP｜海外充值 & 海外储值博客 🌏
 
 > 专为海外华人、留学生、港澳台用户打造的国内应用储值经验分享站点，解决境外支付报错、充值渠道踩坑等难题。
 
@@ -12,11 +12,13 @@
 - 💬 社交娱乐：Chamet、SuperLive等海外华人社交平台充值
 - 🌍 服务地区：北美、欧洲、东南亚、中国香港、中国台湾、马来西亚、新加坡
 
+---
+
 ## 📖 文章列表
 
 想要了解过往的其它海外充值攻略、资讯可以点击前往[CARDMVP资讯分类页](page1.md)
 
-### 中文文章
+### 🇨🇳 中文文章
 - [2026 海外留学生必备数字消费清单：App Store 礼品卡与国内影音会员充值指南](overseas-student-digital-guide.md)
 - [海外想充欢乐斗地主？两种充值方式差别很大，别选错渠道-CARDMVP海外充值](huanle-doudizhu.md)
 - [B 站海外充值完整指南｜分清电池、B 币、大会员，海外华人充值渠道对比-CARDMVP](bilibili-haiwai.md)
@@ -41,4 +43,4 @@
 - [CARDMVP International Site: Reliable Cross-Border Live Top-Up for Overseas Users](haiwai-jianjie.md)
 
 ---
-> 免责提示：本站仅为经验科普分享，不构成交易诱导，虚拟商品请理性消费。
+> ⚠️ 免责提示：本站仅为经验科普分享，不构成交易诱导，虚拟商品请理性消费。
