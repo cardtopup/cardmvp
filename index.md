@@ -32,12 +32,12 @@
 - [抖音鑽石怎麼充最划算？台灣海外抖音儲值平台推薦](douyin-zuanshi.md)
 - [测测 App 海外充值攻略｜充值方法、流程及注意事项](cece-chongzhi.md)
 - [海外充值月糖实操干货，聊聊 CARDMVP 上手体验](yuetang-chongzhi.md)
-- [海外快手币如何充值｜CARDMVP 实操分享](kuaishoubi.md)
+- [海外怎么充值快手快币最划算？2026快币比例换算、支持支付方式与安全代充全解析](gh7_cardmvp_kuaishou_2026.md)
 
 ### 🌐 英文文章
 - [Instant Global Game Top-Up & Digital Gift Cards: A Fast, Secure Way to Recharge Worldwide](global-game-topup-guide.md)
 - [Where can you buy Chamet coins and do Chamet recharge safely? CARDMVP](chamet.md)
-- [Chamet Recharge: Where to Do a Safe Chamet Top Up for Chamet Diamond Top Up](chamet-recharge.md)
+- [How to Recharge Bigo Live Diamonds Cheap & Fast (2026 Guide): Instant Top-Up Without Fees](gh7_cardmvp_bigolive_en_2026.md)
 - [Douyin Top Up for Global Fans , Safe, Fast Douyin Diamond Top-Up on CARDMVP English Site](douyin-yingwen.md)
 - [Douyin Diamond Recharge: Real User Experience & Step-by-Step Workaround for Overseas Fans](douyin-diamond.md)
 - [CARDMVP International Site: Reliable Cross-Border Live Top-Up for Overseas Users](haiwai-jianjie.md)
