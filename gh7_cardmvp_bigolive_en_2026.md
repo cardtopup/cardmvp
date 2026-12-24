@@ -1,5 +1,5 @@
 ---
-title: How to Recharge Bigo Live Diamonds Cheap & Fast (2026 Guide): Instant Top Up Without Fees - CARDMVP International
+title: How to Recharge Bigo Live Diamonds Cheap & Fast (2026 Guide): Instant Top Up Without Fees (CARDMVP International)
 date: 2026-12-24
 author: CARDMVP International
 lang: en
